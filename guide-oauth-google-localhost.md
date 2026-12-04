@@ -6,7 +6,7 @@
 > **Résultat :** un couple **Client ID / Client Secret** qui connecte **votre n8n local** à Google Sheets, Drive et Gmail, et qui **ne s'expire pas au bout de 7 jours**.
 
 > [!NOTE]
-> Ce guide est la **version « localhost »** du guide OAuth Google utilisé sur le serveur de l'école (`guide-oath-google.md`). Les étapes dans Google Cloud sont presque identiques. **La différence principale** : l'adresse de redirection (*URI de redirection*) n'est pas celle du serveur de l'école, mais celle de **votre** n8n local. Ce guide insiste sur les pièges propres à `localhost`.
+> Ce guide est la **version « localhost »** du guide OAuth Google utilisé sur le serveur de l'école [guide-oath-google.md](guide-oath-google.md). Les étapes dans Google Cloud sont presque identiques. **La différence principale** : l'adresse de redirection (*URI de redirection*) n'est pas celle du serveur de l'école, mais celle de **votre** n8n local. Ce guide insiste sur les pièges propres à `localhost`.
 
 > [!NOTE]
 > Les écrans de Google Cloud changent souvent (noms de menus, emplacement des boutons). Ce guide donne les noms en **anglais** et leur équivalent **français** quand il est connu. Si un libellé diffère légèrement chez vous, cherchez le mot-clé le plus proche.
